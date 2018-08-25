@@ -1,0 +1,70 @@
+# 머신 러닝의 기본적인 용어와 개념 설명
+
+## 무엇이 머신 러닝인가?
+
+### 머신 러닝의 개념
+
+주어진 환경과 조건 내에서 개발이 진행될 때 explicit programming이라고 한다. 그러나 모든 프로그래밍 작업이 explicit 하지는 않는데, 예를 들어, 스팸 필터나 무인 주행 자동차는 예측할 수 없는 많은 규칙이 있다.
+
+그래서 1959년에 Arthur Samuel이라는 사람이 다음과 같은 생각을 했다. 우리가 모든 조건을 일일히 프로그래밍 하는 것이 아니라, 주어진 자료나 현상에서 자동적으로 배우게 하는 것이다. 이것이 바로 머신러닝의 시초이다. 즉, 프로그래밍에 개발자가 관여하는 것이 아니라 주어진 자료를 바탕으로 학습하는것이 머신 러닝이라고 할 수 있다.
+
+### Supervised/Unsupervised learning
+
+머신러닝은 학습하는 방법에 따라 Supervised/Unsupervised learning으로 나뉜다.
+
+Supervised : label들이 정해져있는 데이터(traning set)로 학습하는 것을 Supervised leaning이라고 한다. 예를 들어, 이미지가 고양이/개 인지 판별하는 프로그램도 머신 러닝을 바탕으로 개발되는데, cat 또는 dog라는 label이 달려있는 이미지로 먼저 학습을 진행한 후 판별을 하게 된다.
+
+Unsupervised : 일일히 label을 달수 없는 자료가 있다. 예를 들면, Google news(비슷한 카테고리의 뉴스 수집)나 Word clustering(단어 수집)등이 있다. 이는 주어진 자료가 아닌 프로그램이 스스로 학습해야한다.
+
+이중에서 Supervised learning을 주로 다룰 예정이다.
+
+### Supervised learning
+
+Supervised learning에서 다루는 주요한 문제점은 다음과 같다
+
+- Image labeling : 이미지로부터 학습
+- Email spam filter : 스팸인지 아닌지 구분된 이메일로 부터 학습
+- Predicting exam score : 이전에 시험을 친 사람들의 준비시간 대비 성적으로 자신의 기대 성적을 예측
+
+### Supervised learning의 종류
+
+Supervised learning를 다루는 경우 케이스는 대개 3가지로 압축된다.
+
+- 시험 공부 시간 대비 최종 시험의 점수 : 0 ~ 100점 까지 넓은 분포도를 보이는 경우 regression이라고 한다.
+- 시험 공부 시간 대비 최종 시험의 결과(Pass/non-Pass) : 결과를 2가지로 예측하는 경우 binary classification라고 한다.
+- 시험 공부 시간 대비 최종 시험의 등급(A,B,C,E and F) : 결과가 다중인 경우 multi-label classification라고 한다.
+
+<img src="https://user-images.githubusercontent.com/20614643/44619947-f1978f00-a8c7-11e8-8b91-89a709b6faa5.png
+" width="250px"/>
+<img src="https://user-images.githubusercontent.com/20614643/44619948-f1978f00-a8c7-11e8-8be7-2397f346ebb5.png
+" width="250px"/>
+<img src="https://user-images.githubusercontent.com/20614643/44619934-8e0d6180-a8c7-11e8-83ee-84875b449b05.png
+" width="250px"/>
+
+### Traning data set
+
+Supervised learning은 다음과 같은 값들을 주로 사용한다.
+
+- ML(머신 러닝): 모델
+- Y(label): 정해진 값
+- X: 특징(feature)
+
+데이터 셋은 Y와 X로 구성되므로, 특징에 따라 정해진 값을 학습하여 모델이 도출 된다.
+이 때, 임의의 X 값을 구성된 모델에 대입 했을 때, Y의 예상값을 구하는게 일반적인 Supervised learning의 예이다.
+때문에 모델의 구성을 위해 미리 준비된 Traning data set이 필요하다.
+
+### 알파고?
+
+앞서 든 예와 같이 알파고는 다음과 같은 순서로 동작했다.
+
+1. 기존의 사람들이 바둑을 둔 기보를 학습한다.
+2. 이세돌이 돌을 착수 한다
+3. 이 데이터를 입력 받아 모델에 적용한 후 결과값을 내놓는다.
+
+
+## 러닝은 무엇인가?
+
+## Regression은 무엇인가?
+
+## classification은 무엇인가?
+
