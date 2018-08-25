@@ -35,9 +35,9 @@ Supervised learning를 다루는 경우 케이스는 대개 3가지로 압축된
 - 시험 공부 시간 대비 최종 시험의 등급(A,B,C,E and F) : 결과가 다중인 경우 multi-label classification라고 한다.
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/20614643/44619947-f1978f00-a8c7-11e8-8b91-89a709b6faa5.png" width="250px"/>
-<img src="https://user-images.githubusercontent.com/20614643/44619948-f1978f00-a8c7-11e8-8be7-2397f346ebb5.png" width="250px"/>
-<img src="https://user-images.githubusercontent.com/20614643/44619934-8e0d6180-a8c7-11e8-83ee-84875b449b05.png" width="250px"/>
+<img src="https://user-images.githubusercontent.com/20614643/44619947-f1978f00-a8c7-11e8-8b91-89a709b6faa5.png" width="150px"/>
+<img src="https://user-images.githubusercontent.com/20614643/44619948-f1978f00-a8c7-11e8-8be7-2397f346ebb5.png" width="150px"/>
+<img src="https://user-images.githubusercontent.com/20614643/44619934-8e0d6180-a8c7-11e8-83ee-84875b449b05.png" width="150px"/>
 <p/>
 
 ### Traning data set
