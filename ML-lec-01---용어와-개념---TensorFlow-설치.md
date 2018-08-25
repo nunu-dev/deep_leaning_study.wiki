@@ -34,12 +34,14 @@ Supervised learning를 다루는 경우 케이스는 대개 3가지로 압축된
 - 시험 공부 시간 대비 최종 시험의 결과(Pass/non-Pass) : 결과를 2가지로 예측하는 경우 binary classification라고 한다.
 - 시험 공부 시간 대비 최종 시험의 등급(A,B,C,E and F) : 결과가 다중인 경우 multi-label classification라고 한다.
 
+<p align="center">
 <img src="https://user-images.githubusercontent.com/20614643/44619947-f1978f00-a8c7-11e8-8b91-89a709b6faa5.png
 " width="250px"/>
 <img src="https://user-images.githubusercontent.com/20614643/44619948-f1978f00-a8c7-11e8-8be7-2397f346ebb5.png
 " width="250px"/>
 <img src="https://user-images.githubusercontent.com/20614643/44619934-8e0d6180-a8c7-11e8-83ee-84875b449b05.png
 " width="250px"/>
+<p/>
 
 ### Traning data set
 
@@ -60,7 +62,6 @@ Supervised learning은 다음과 같은 값들을 주로 사용한다.
 1. 기존의 사람들이 바둑을 둔 기보를 학습한다.
 2. 이세돌이 돌을 착수 한다
 3. 이 데이터를 입력 받아 모델에 적용한 후 결과값을 내놓는다.
-
 
 ## 러닝은 무엇인가?
 
