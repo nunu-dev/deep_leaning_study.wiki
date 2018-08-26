@@ -106,6 +106,17 @@ $ pyenv virtualenv [python version] [environment name]
 $ pyenv activate [environment name]
 $ pyenv deactivate
 
+### 특정 버전 파이썬이 설치되지 않을 경우
+
+```bash
+$ brew install homebrew/dupes/zlib 
+$ brew install readline xz
+$ CFLAGS="-I$(brew --prefix openssl)/include" \
+LDFLAGS="-L$(brew --prefix openssl)/lib" \
+pyenv install -v 3.6.3
+```
+
+
 ### 특정 폴더 진입시 가상환경 자동실행 설정
 
 ```bash
