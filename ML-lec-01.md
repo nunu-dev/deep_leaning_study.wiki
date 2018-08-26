@@ -76,13 +76,71 @@ Supervised learning은 다음과 같은 값들을 주로 사용한다.
 
 결국 이러한 텐서들의 흐름을 표현하는 것이 텐서플로의 네이밍(naming) 비화이다.
 
-### 텐서플로 설치
+### 가상환경 설치 및 설정
 
-텐서플로는 다음 사이트에서 설치 방법을 확인해보도록 하자.
+```
+# pip 설치
+$ sudo easy_install pip
 
-[텐서플로 설치 방법](https://meisteruser.net/devflow/1863)
+# xcode 명령어 라인 도구 설치
+xcode-select --install
 
-설치 후 확인은 다음과 같다
+# pyenv 설치 및 환경변수 설정
+$ brew install pyenv
+$ echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bash_profile
+$ echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bash_profile
+$ echo 'eval "$(pyenv init -)"' >> ~/.bash_profile
+$ source ~/.bash_profile
+
+# virtualenv 설치 
+$ brew install pyenv-virtualenv
+$ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile
+$ source ~/.bash_profile
+
+# 파이썬 버전 확인 후 특정 버전 설치(3.7은 현재 텐서플로 지원 안됨)
+$ pyenv install --list
+$ pyenv install [python version]
+
+# 가상 환경 생성 및 실행
+$ pyenv virtualenv [python version] [environment name]
+$ pyenv activate [environment name]
+$ pyenv deactivate
+
+### 특정 폴더 진입시 가상환경 자동실행 설정
+
+```bash
+$ brew install autoenv
+$ echo 'source /usr/local/opt/autoenv/activate.sh' >> ~/.bash_profile
+$ source ~/.bash_profile
+
+/Users/eunwoo/.zshrc:source:112: no such file or directory: /Users/eunwoo/.autoenv/activate.sh
+autoenv:
+autoenv: WARNING:
+autoenv: This is the first time you are about to source /Users/eunwoo/Desktop/tensorflow/.env:
+autoenv:
+autoenv:   --- (begin contents) ---------------------------------------
+autoenv:     pyenv activate tensorflow$
+autoenv:
+autoenv:   --- (end contents) -----------------------------------------
+autoenv:
+autoenv: Are you sure you want to allow this? (y/N)
+```
+
+### 가상 환경(virtualenv, pyenv) 명령어
+
+```bash
+$ pyenv install --list # 다운가능한 파이썬 버전 목록 보기
+$ pyenv install [python version] # 특정 파이썬 버전 설치
+$ pyenv versions # 설치된 python의 버전들 보기
+
+# pyenv-virtualenv 명령어
+$ pyenv virtualenv [python version] [environment name] # 가상환경 생성
+$ pyenv activate [environment name] # 가상 환경 실행
+$ pyenv deactivate # 가상 환경 종료
+
+```
+
+### 설치 확인
 
 ```bash
 $ python3
