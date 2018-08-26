@@ -97,7 +97,7 @@ $ brew install pyenv-virtualenv
 $ echo 'eval "$(pyenv virtualenv-init -)"' >> ~/.bash_profile
 $ source ~/.bash_profile
 
-# 파이썬 버전 확인 후 특정 버전 설치(3.7은 현재 텐서플로 지원 안됨)
+# 파이썬 버전 확인 후 특정 버전 설치(현재 기준 텐서플로가 지원되는 최신 버전은 3.5.6 이다)
 $ pyenv install --list
 $ pyenv install [python version]
 
@@ -143,6 +143,7 @@ autoenv: Are you sure you want to allow this? (y/N)
 $ pyenv install --list # 다운가능한 파이썬 버전 목록 보기
 $ pyenv install [python version] # 특정 파이썬 버전 설치
 $ pyenv versions # 설치된 python의 버전들 보기
+$ pyenv uninstall [environment name] # 가상환경 삭제
 
 # pyenv-virtualenv 명령어
 $ pyenv virtualenv [python version] [environment name] # 가상환경 생성
@@ -151,13 +152,17 @@ $ pyenv deactivate # 가상 환경 종료
 
 ```
 
-### 설치 확인
+### 텐서플로 설치 및 확인
 
 ```bash
+# 텐서플로 설치
+pip3 install --upgrade tensorflow
+
+# 설치 확인
 $ python3
 >>> import tensorflow as tf
 >>> tf.__version__
-'1.0.0'
+'1.10.1'
 ```
 
 
