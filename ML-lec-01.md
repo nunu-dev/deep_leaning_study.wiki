@@ -167,4 +167,32 @@ $ python3
 '1.10.1'
 ```
 
+### 예제 소스코드
+
+https://github.com/hunkim/DeepLearningZeroToAll/
+
+## 실습
+
+### TensorFlow Hello World
+
+```py
+import tensorflow as tf
+```
+
+앞서 버전 확인에서 한 것 처럼 텐서플로 모듈을 사용하기위해 import 한다.
+
+```py
+hello = tf.constant("Hello, TensorFlow!")
+```
+
+import 된 텐서플로에 Hello, TensorFlow라는 문자열을 상수(constant)로 설정한다. 상당히 간단해 보이지만 그래프에 문자열이 있는 노드를 생성한 것과 동일하다.
+
+```py
+sess = tf.Session()
+print(sess.run(hello))
+```
+
+텐서플로는 session을 만들고, 여기에 노드를 적용시켜 실행이 가능하다.
+
+
 
