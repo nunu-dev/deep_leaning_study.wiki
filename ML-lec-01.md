@@ -106,6 +106,8 @@ $ pyenv virtualenv [python version] [environment name]
 $ pyenv activate [environment name]
 $ pyenv deactivate
 
+```
+
 ### 특정 버전 파이썬이 설치되지 않을 경우
 
 ```bash
